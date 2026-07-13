@@ -1,0 +1,8 @@
+# KarmaCore — Robots.txt
+# https://karmacore.com/
+
+User-agent: *
+Allow: /
+Disallow: /private/
+
+Sitemap: https://karmacore.com/sitemap.xml
